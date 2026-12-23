@@ -6,10 +6,10 @@
 
 ## 主要差異
 
-| 項目 | OpenCode | Codex | Trae IDE |
+| 項目 | OpenCode | Codex |  |
 |------|----------|-------|----------|
-| 設定檔 | `opencode.json` | `config.toml` | `.trae/mcp.json` |
-| 專案檔 | `AGENTS.md` | `AGENTS.md` | `AGENTS.md` / `.trae/rules/` |
+| 設定檔 | `opencode.json` | `config.toml` | `./mcp.json` |
+| 專案檔 | `AGENTS.md` | `AGENTS.md` | `AGENTS.md` / `./rules/` |
 | MCP | 編輯 JSON | `codex mcp add` | 編輯 JSON / GUI |
 | Skills dir | `~/.agents/skills/`（全域）或 `.agents/skills/`（專案） | `~/.codex/skills/` | `~/.agents/skills/`（全域）或 `.agents/skills/`（專案） |
 
@@ -39,7 +39,7 @@
 
 ## MCP / 技能安裝流程
 
-安裝任何涉及 **MCP 伺服器**或**技能**的懶人包時，先確認使用者使用的平台（OpenCode 或 Trae IDE），再遵循以下流程：
+安裝任何涉及 **MCP 伺服器**或**技能**的懶人包時，先確認使用者使用的平台（OpenCode 或 ），再遵循以下流程：
 
 1. **先詢問安裝層級**（安裝前）：全域 or 專案
    - 全域 → 安裝到對應的全域路徑（見下方「平台設定路徑速查」）
@@ -63,13 +63,13 @@
 
 ### 平台設定路徑速查
 
-| | OpenCode | Trae IDE |
+| | OpenCode |  |
 |---|---|---|
-| 專案 MCP | `opencode.json` 的 `"mcp"` | `.trae/mcp.json` 的 `"mcpServers"` |
-| 全域 MCP | `~/.config/opencode/opencode.json` 的 `"mcp"` | `%APPDATA%\Trae\User\mcp.json` 的 `"mcpServers"` |
+| 專案 MCP | `opencode.json` 的 `"mcp"` | `./mcp.json` 的 `"mcpServers"` |
+| 全域 MCP | `~/.config/opencode/opencode.json` 的 `"mcp"` | `%APPDATA%\\User\mcp.json` 的 `"mcpServers"` |
 | 專案 Skills | `.agents/skills/` | `.agents/skills/` |
 | 全域 Skills | `~/.agents/skills/` | `~/.agents/skills/` |
-| 專案規則 | `AGENTS.md` | `AGENTS.md` / `.trae/rules/` |
+| 專案規則 | `AGENTS.md` | `AGENTS.md` / `./rules/` |
 
 ## 全局 MCP 列表（OpenCode）
 
@@ -85,9 +85,9 @@
 | mcp-atlassian | Atlassian | JIRA + Confluence | 工作機 |
 | trac | Trac | Ticket/Wiki 管理 | 工作機 |
 
-## 全局 MCP 列表（Trae IDE）
+## 全局 MCP 列表（）
 
-以下 MCP 伺服器已安裝在全局 `%APPDATA%\Trae\User\mcp.json`（與 OpenCode 同一份清單，跨專案共用）：
+以下 MCP 伺服器已安裝在全局 `%APPDATA%\\User\mcp.json`（與 OpenCode 同一份清單，跨專案共用）：
 
 | MCP | 類型 | 用途 | 安裝位置 |
 |-----|------|------|---------|

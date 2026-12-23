@@ -6,7 +6,7 @@
 
 # Agents 懒人包
 
-> 支持 **OpenCode**、**Trae IDE**、**Codex** 等多平台。
+> 支持 **OpenCode**、****、**Codex** 等多平台。
 > 每个懒人包内含各平台的安装、更新、移除说明。
 
 ---
@@ -56,12 +56,12 @@ npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --ski
 
 安装后对 OpenCode 说该技能对应的关键字即可启动。
 
-### 方式三：手动安装（Trae IDE）
+### 方式三：手动安装（）
 
-若你使用 **Trae IDE**，每个懒人包末尾都有 `## Trae 对应操作` 区块，说明如何在 Trae 上安装、更新、移除该服务。
+若你使用 ****，每个懒人包末尾都有 `##  对应操作` 区块，说明如何在  上安装、更新、移除该服务。
 
 ```bash
-# 以 Obsidian 为例，开启项目的 .trae/mcp.json，在 mcpServers 加入：
+# 以 Obsidian 为例，开启项目的 ./mcp.json，在 mcpServers 加入：
 # {
 #   "mcpServers": {
 #     "obsidian": {
@@ -72,12 +72,12 @@ npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --ski
 # }
 ```
 
-> 全域 MCP 设定请编辑 `%APPDATA%\Trae\User\mcp.json`（与 Cursor 兼容）。
+> 全域 MCP 设定请编辑 `%APPDATA%\\User\mcp.json`（与 Cursor 兼容）。
 
 ### 方式四：手动下载 MD 文件
 
 1. 下载对应的懒人包（MD 文件）
-2. 开启终端，在项目目录执行 `opencode`（或开启 Trae IDE）
+2. 开启终端，在项目目录执行 `opencode`（或开启 ）
 3. 把懒人包内容丢给 AI，它会自动执行
 
 ---
@@ -118,7 +118,7 @@ npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --ski
 PAT / Token **不要**写入此文件。它们应存放于对应平台的配置文件中：
 
 - **OpenCode**：`~/.config/opencode/opencode.json` 的 MCP 环境变量
-- **Trae IDE**：`.trae/mcp.json` 或 `%APPDATA%\Trae\User\mcp.json` 的 env 区块
+- ****：`./mcp.json` 或 `%APPDATA%\\User\mcp.json` 的 env 区块
 
 详见模板中的「操作规范」与「安全规范」。
 
@@ -126,12 +126,12 @@ PAT / Token **不要**写入此文件。它们应存放于对应平台的配置�
 
 ## Agents 设定对照表
 
-| 项目 | OpenCode | Trae IDE |
+| 项目 | OpenCode |  |
 |------|----------|----------|
-| 安装 | `npm install -g opencode-ai` | 从 trae.ai 下载 |
-| 全域设定 | `~/.config/opencode/opencode.json` | `%APPDATA%\Trae\User\mcp.json` |
-| 项目指令文件 | `AGENTS.md` | `AGENTS.md` / `.trae/rules/` |
-| MCP 配置 | 编辑 opencode.json | 编辑 `.trae/mcp.json` |
+| 安装 | `npm install -g opencode-ai` | 从 .ai 下载 |
+| 全域设定 | `~/.config/opencode/opencode.json` | `%APPDATA%\\User\mcp.json` |
+| 项目指令文件 | `AGENTS.md` | `AGENTS.md` / `./rules/` |
+| MCP 配置 | 编辑 opencode.json | 编辑 `./mcp.json` |
 | Skill 机制 | `.agents/skills/` 或 `~/.agents/skills/`（全局） | `.agents/skills/` 或 `~/.agents/skills/`（全局） |
 | 命令 | 有 `/` 内置命令 | GUI 界面操作 |
 
@@ -140,13 +140,13 @@ PAT / Token **不要**写入此文件。它们应存放于对应平台的配置�
 ## 最低先备条件
 
 - [ ] **OpenCode 用户**：Node.js 18+ 已安装
-- [ ] **Trae 用户**：已安装 Trae IDE（从 [trae.ai](https://www.trae.ai) 下载）
+- [ ] ** 用户**：已安装 （从 [.ai](https://www..ai) 下载）
 - [ ] 电脑有网络连線
 - [ ] 各懒人包的详细先备条件，请参阅 [SKILL.md](SKILL.md) 的「前置需求」字段
 
 ---
 
-## 懒人包清单（支持 OpenCode / Trae IDE / Codex 等）
+## 懒人包清单（支持 OpenCode /  / Codex 等）
 
 | 编号 | 名称 | 类型 | 状态 | 说明 | 支持状态 |
 |------|------|------|------|------|----------|
@@ -174,4 +174,4 @@ PAT / Token **不要**写入此文件。它们应存放于对应平台的配置�
 
 - **Source**: https://github.com/mathruffian-dot/opencode-lazy-packs
 - **OpenCode**：[anomalyco/opencode](https://github.com/anomalyco/opencode) — 本懒人包所服务的 AI Coding Agent
-- **Trae IDE**：[trae.ai](https://www.trae.ai) — 支持的另一个平台
+- ****：[.ai](https://www..ai) — 支持的另一个平台

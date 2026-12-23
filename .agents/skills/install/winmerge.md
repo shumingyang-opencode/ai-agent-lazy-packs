@@ -29,7 +29,3 @@
 ## 驗證
 
 `npx skills list -g` 應見 `winmerge`；對話說「幫我比較這兩個資料夾」觸發。
-
-## Trae 對應操作
-
-> 設定落點：技能本體 Trae / OpenCode 共用 `~/.agents/skills/`，複製目錄即可；WinMerge 應用程式為 Windows 專用，Trae IDE 同樣依賴 WinMergeU.exe。平台落點表見 `install/SKILL.md`。

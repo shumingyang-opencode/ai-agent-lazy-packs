@@ -175,28 +175,6 @@ winget uninstall GitHub.cli    # Windows
 
 ---
 
-## Trae 對應操作
-
-> 設定落點：本項無 MCP 註冊，Trae 以相同 CLI 指令操作（全域技能目錄與 OpenCode 共用 `~/.agents/skills/`）；平台落點表見 `install/SKILL.md`。
-
-
-> 若你使用 **Trae IDE**，安裝方式與 OpenCode 完全相同。
-> 所有 CLI 工具（git、gh 等）在 Trae 環境中可直接使用。
-
-### 在 Trae 上安裝
-
-與上方步驟完全相同，無需額外設定。
-
-### 在 Trae 上更新
-
-與 OpenCode 相同。
-
-### 在 Trae 上移除
-
-與 OpenCode 相同。
-
----
-
 ## 更新紀錄
 
 | 日期 | 版本 | 更新內容 |

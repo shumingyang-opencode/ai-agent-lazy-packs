@@ -6,23 +6,21 @@
 
 # Agents Lazy Packs
 
-> Supports **OpenCode**, **Trae IDE**, **Codex** and more.
+> Supports **OpenCode**, ****, **Codex** and more.
 > Each pack includes install, update and removal instructions for each platform.
 
 ---
 
 ## 安裝教學摘要
 
-本 Repo 提供 15 個「懶人包」（Lazy Packs），讓你在 OpenCode / Trae IDE / Codex 等 AI 編碼工具中快速安裝各種技能與 MCP 服務。以下是三步驟快速上手：
+本 Repo 提供 15 個「懶人包」（Lazy Packs），讓你在 OpenCode /  / Codex 等 AI 編碼工具中快速安裝各種技能與 MCP 服務。以下是三步驟快速上手：
 
 **Step 1：環境建置**
 - 安裝 OpenCode：`npm install -g opencode-ai`（需 Node.js 18+）
-- 或安裝 Trae IDE：從 [trae.ai](https://www.trae.ai) 下載
 
 **Step 2：MCP 串接**
 - 將所需的 Lazy Pack（MD 檔案）內容貼給 AI，它會自動編輯對應的 MCP 設定檔
 - OpenCode 設定檔路徑：`~/.config/opencode/opencode.json`
-- Trae IDE 設定檔路徑：`.trae/mcp.json`
 
 **Step 3：技能安裝**
 - 對 AI 說「幫我安裝位在 `https://github.com/...` 的技能」即可一鍵安裝
@@ -75,12 +73,11 @@ Available skill names:
 
 Once installed, just say the corresponding keyword to OpenCode.
 
-### Method 3: Manual Install (Trae IDE)
+### Method 3: Manual Install ()
 
-If you use **Trae IDE**, each pack has a `## Trae 對應操作` section at the end explaining how to install, update, and remove the service.
+If you use ****, each pack has a `##  對應操作` section at the end explaining how to install, update, and remove the service.
 
 ```bash
-# Example: add Obsidian to .trae/mcp.json:
 # {
 #   "mcpServers": {
 #     "obsidian": {
@@ -91,12 +88,12 @@ If you use **Trae IDE**, each pack has a `## Trae 對應操作` section at the e
 # }
 ```
 
-> For global MCP settings, edit `%APPDATA%\Trae\User\mcp.json` (compatible with Cursor).
+> For global MCP settings, edit `%APPDATA%\\User\mcp.json` (compatible with Cursor).
 
 ### Method 4: Manual Download (MD Files)
 
 1. Download the corresponding lazy pack (MD file)
-2. Open terminal and run `opencode` in your project directory (or open Trae IDE)
+2. Open terminal and run `opencode` in your project directory (or open )
 3. Paste the pack content to the AI — it will execute automatically
 
 ---
@@ -133,7 +130,6 @@ Some packs have a built-in read account info step that can use this file:
 PAT / Tokens should **NOT** be written to this file. Store them in your platform config:
 
 - **OpenCode**: `~/.config/opencode/opencode.json` MCP environment variables
-- **Trae IDE**: `.trae/mcp.json` or `%APPDATA%\Trae\User\mcp.json` env block
 
 See the template's "Operation Rules" and "Security Rules" for details.
 
@@ -141,12 +137,9 @@ See the template's "Operation Rules" and "Security Rules" for details.
 
 ## Agent Setup Reference
 
-| Item | OpenCode | Trae IDE |
+| Item | OpenCode |  |
 |------|----------|----------|
-| Install | `npm install -g opencode-ai` | Download from trae.ai |
-| Global Config | `~/.config/opencode/opencode.json` | `%APPDATA%\Trae\User\mcp.json` |
-| Project Instruction File | `AGENTS.md` | `AGENTS.md` / `.trae/rules/` |
-| MCP Configuration | Edit opencode.json | Edit `.trae/mcp.json` |
+| Global Config | `~/.config/opencode/opencode.json` | `%APPDATA%\\User\mcp.json` |
 | Skill Mechanism | `.agents/skills/` or `~/.agents/skills/` (global) | `.agents/skills/` or `~/.agents/skills/` (global) |
 | Commands | `/` built-in commands | GUI interface |
 
@@ -155,13 +148,12 @@ See the template's "Operation Rules" and "Security Rules" for details.
 ## Minimum Prerequisites
 
 - [ ] **OpenCode users**: Node.js 18+ installed
-- [ ] **Trae IDE users**: Trae IDE installed from [trae.ai](https://www.trae.ai)
 - [ ] Internet connection
 - [ ] See each pack's prerequisites in the "前置需求" column of [SKILL.md](SKILL.md)
 
 ---
 
-## Pack List (Supports OpenCode / Trae IDE / Codex etc.)
+## Pack List (Supports OpenCode /  / Codex etc.)
 
 | # | Name | Type | Version | Description | Support |
 |---|------|------|---------|-------------|---------|
@@ -186,4 +178,3 @@ See the template's "Operation Rules" and "Security Rules" for details.
 
 - **Source**: https://github.com/mathruffian-dot/opencode-lazy-packs
 - **OpenCode**: [anomalyco/opencode](https://github.com/anomalyco/opencode) — The AI Coding Agent this pack serves
-- **Trae IDE**: [trae.ai](https://www.trae.ai) — Another supported platform

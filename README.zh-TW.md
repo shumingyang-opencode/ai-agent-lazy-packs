@@ -6,7 +6,7 @@
 
 # Agents 懶人包
 
-> 支援 **OpenCode**、**Trae IDE**、**Codex** 等多平台。
+> 支援 **OpenCode**、****、**Codex** 等多平台。
 > 每個懶人包內含各平台的安裝、更新、移除說明。
 
 ---
@@ -54,16 +54,16 @@ npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --ski
 | `winmerge` | File/Folder Comparison (WinMerge) |
 | `workflow-skills` | Start/Shutdown/Project-Init Workflow Skills |
 | `27-gen-pptx` | 通用簡報產製技能 — 六引擎工作流：技術文件/Repo/Spec→可編輯 .pptx |
-| `30-trae-opencode` | TRAE & OpenCode 雙向驅動 — OpenCode↔TRAE 雙向 CLI 驅動（bytedance/trae-agent） |
+| `30--opencode` | TRAE & OpenCode 雙向驅動 — OpenCode↔TRAE 雙向 CLI 驅動（bytedance/-agent） |
 
 安裝後對 OpenCode 說該技能對應的關鍵字即可啟動。
 
-### 方式三：手動安裝（Trae IDE）
+### 方式三：手動安裝（）
 
-若你使用 **Trae IDE**，每個懶人包末尾都有 `## Trae 對應操作` 區塊，說明如何在 Trae 上安裝、更新、移除該服務。
+若你使用 ****，每個懶人包末尾都有 `##  對應操作` 區塊，說明如何在  上安裝、更新、移除該服務。
 
 ```bash
-# 以 Obsidian 為例，開啟專案的 .trae/mcp.json，在 mcpServers 加入：
+# 以 Obsidian 為例，開啟專案的 ./mcp.json，在 mcpServers 加入：
 # {
 #   "mcpServers": {
 #     "obsidian": {
@@ -74,12 +74,12 @@ npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --ski
 # }
 ```
 
-> 全域 MCP 設定請編輯 `%APPDATA%\Trae\User\mcp.json`（與 Cursor 相容）。
+> 全域 MCP 設定請編輯 `%APPDATA%\\User\mcp.json`（與 Cursor 相容）。
 
 ### 方式四：手動下載 MD 檔
 
 1. 下載對應的懶人包（MD 檔）
-2. 開啟終端機，在專案目錄執行 `opencode`（或開啟 Trae IDE）
+2. 開啟終端機，在專案目錄執行 `opencode`（或開啟 ）
 3. 把懶人包內容丟給 AI，它會自動執行
 
 ---
@@ -120,7 +120,7 @@ npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --ski
 PAT / Token **不要**寫入此檔案。它們應存放於對應平台的設定檔中：
 
 - **OpenCode**：`~/.config/opencode/opencode.json` 的 MCP 環境變數
-- **Trae IDE**：`.trae/mcp.json` 或 `%APPDATA%\Trae\User\mcp.json` 的 env 區塊
+- ****：`./mcp.json` 或 `%APPDATA%\\User\mcp.json` 的 env 區塊
 
 詳見範本中的「操作規範」與「安全規範」。
 
@@ -128,12 +128,12 @@ PAT / Token **不要**寫入此檔案。它們應存放於對應平台的設定�
 
 ## Agents 設定對照表
 
-| 項目 | OpenCode | Trae IDE |
+| 項目 | OpenCode |  |
 |------|-------------|----------|
-| 安裝 | `npm install -g opencode-ai` | 從 trae.ai 下載 |
-| 全域設定 | `~/.config/opencode/opencode.json` | `%APPDATA%\Trae\User\mcp.json` |
-| 專案指令檔 | `AGENTS.md` | `AGENTS.md` / `.trae/rules/` |
-| MCP 配置 | 編輯 opencode.json | 編輯 `.trae/mcp.json` |
+| 安裝 | `npm install -g opencode-ai` | 從 .ai 下載 |
+| 全域設定 | `~/.config/opencode/opencode.json` | `%APPDATA%\\User\mcp.json` |
+| 專案指令檔 | `AGENTS.md` | `AGENTS.md` / `./rules/` |
+| MCP 配置 | 編輯 opencode.json | 編輯 `./mcp.json` |
 | Skill 機制 | `.agents/skills/` 或 `~/.agents/skills/`（全域） | `.agents/skills/` 或 `~/.agents/skills/`（全域） |
 | 命令 | 有 `/` 內建命令 | GUI 介面操作 |
 
@@ -142,13 +142,13 @@ PAT / Token **不要**寫入此檔案。它們應存放於對應平台的設定�
 ## 最低先備條件
 
 - [ ] **OpenCode 用戶**：Node.js 18+ 已安裝
-- [ ] **Trae 用戶**：已安裝 Trae IDE（從 [trae.ai](https://www.trae.ai) 下載）
+- [ ] ** 用戶**：已安裝 （從 [.ai](https://www..ai) 下載）
 - [ ] 電腦有網路連線
 - [ ] 各懶人包的詳細先備條件，請參閱 [SKILL.md](SKILL.md) 的「前置需求」欄位
 
 ---
 
-## 懶人包清單（支援 OpenCode / Trae IDE / Codex 等）
+## 懶人包清單（支援 OpenCode /  / Codex 等）
 
 | 編號 | 名稱 | 類型 | 狀態 | 說明 | 支援狀態 |
 |------|------|------|------|------|----------|
@@ -176,4 +176,4 @@ PAT / Token **不要**寫入此檔案。它們應存放於對應平台的設定�
 
 - **Source**: https://github.com/mathruffian-dot/opencode-lazy-packs
 - **OpenCode**：[anomalyco/opencode](https://github.com/anomalyco/opencode) — 本懶人包所服務的 AI Coding Agent
-- **Trae IDE**：[trae.ai](https://www.trae.ai) — 支援的另一平台
+- ****：[.ai](https://www..ai) — 支援的另一平台

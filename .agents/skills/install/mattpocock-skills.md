@@ -90,7 +90,7 @@ npx skills list -g
 | 只想裝部分技能？ | 用 `npx skills add mattpocock/skills -g --list` 先列出，再用 `--skill` 指定 |
 | 如何更新？ | 執行 `npx skills update` |
 | 如何移除特定技能？ | `npx skills remove <技能名>` |
-| 這是 Claude Code 專用的嗎？ | 原始設計給 Claude Code，但 SKILL.md 格式已成為開放標準，OpenCode / Trae 均可使用 |
+| 這是 Claude Code 專用的嗎？ | 原始設計給 Claude Code，但 SKILL.md 格式已成為開放標準，OpenCode /  均可使用 |
 
 ---
 

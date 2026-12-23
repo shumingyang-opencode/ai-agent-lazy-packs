@@ -163,7 +163,7 @@ which mcpvault
 git clone https://github.com/kepano/obsidian-skills.git ~/.agents/skills/obsidian-skills
 ```
 
-OpenCode 會自動掃描 `~/.agents/skills/` 下的所有 SKILL.md，不需額外設定。Trae IDE 共用同一全域技能目錄，套件裝好後兩平台皆可用。
+OpenCode 會自動掃描 `~/.agents/skills/` 下的所有 SKILL.md，不需額外設定。 共用同一全域技能目錄，套件裝好後兩平台皆可用。
 
 驗證安裝：
 
@@ -249,42 +249,6 @@ OpenCode 會自動掃描 `~/.agents/skills/` 下的所有 SKILL.md，不需額�
 ```bash
 npm uninstall -g @bitbonsai/mcpvault
 ```
-
----
-
-## Trae 對應操作
-
-> 若你使用 **Trae IDE**，以下為對應的安裝/更新/移除步驟。
-
-### 在 Trae 上安裝（專案層級）
-
-編輯 `.trae/mcp.json`（若無則建立），在 `"mcpServers"` 區塊加入：
-
-```json
-{
-  "mcpServers": {
-    "obsidian": {
-      "command": "npx",
-      "args": ["@bitbonsai/mcpvault", "<VAULT_PATH>"]
-    }
-  }
-}
-```
-
-### 在 Trae 上安裝（全域）
-
-編輯 `%APPDATA%\Trae\User\mcp.json`，在 `"mcpServers"` 區塊加入相同設定。
-
-### 在 Trae 上更新
-
-重複安裝步驟，覆蓋原有設定即可。
-
-### 在 Trae 上移除
-
-- **專案**：從 `.trae/mcp.json` 的 `"mcpServers"` 移除 `obsidian` 區塊
-- **全域**：從 `%APPDATA%\Trae\User\mcp.json` 的 `"mcpServers"` 移除 `obsidian` 區塊
-
-> CLI 工具的安裝/更新/移除方式與 OpenCode 相同，無需額外步驟。
 
 ---
 
