@@ -43,8 +43,6 @@ __pycache__/
 # 瀏覽器控制本機快取
 .playwright-mcp/
 
-# trae-cli 測試產物
-trajectories/
 
 # 重複複本
 Env/
