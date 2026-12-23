@@ -1,4 +1,4 @@
-﻿[**English**](README.md) | [**繁体中文**](README.zh-TW.md) | [**简体中文**]()
+[**English**](README.md) | [**繁体中文**](README.zh-TW.md) | [**简体中文**]()
 
 ---
 
@@ -38,30 +38,21 @@ npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --ski
 
 | Skill 名 | 对应懒人包 |
 |----------|-----------|
-| `00-env-setup` | 环境建置 |
-| `02-github` | 连接 GitHub |
-| `03-svn` | 连接公司 SVN |
-| `04-gitlab-internal` | 连接公司 GitLab |
-| `05-gitlab-personal` | 连接个人 GitLab |
-| `06-obsidian` | 连接 Obsidian |
-| `07-second-brain` | 第二大脑设定 |
-| `09-browser` | 浏览器控制 |
-| `10-workflow-skills` | 开工/收工技能 |
-| `12-markitdown` | 文件转换技能 |
-| `13-graphify` | 知识图谱技能 |
-| `14-awesome-design-md` | 品牌设计套用技能 |
-| `15-ui-ux-pro-max` | UI/UX Pro Max 设计智能 |
-| `16-superpowers` | Superpowers — 完整的 AI 软件开发方法论（14 skills, 1.9M 安装） |
-| `18-frontend-design` | Frontend Design — 辨识度优先的前端设计 |
-| `19-feishu-lark` | 安装飞书 Lark — 文档/消息/群组/日历/多维表格 |
-| `20-jira-confluence` | 安装公司 JIRA & Confluence — Issue 管理、页面搜索、操作自动化 |
-| `21-trac` | 安装公司 Trac — Ticket 管理、Wiki 查阅、搜索自动化 |
-| `23-project-plan-feature` | 功能规划技能 — 10 步骤规划 + init_plan.py 自动建文件 |
-| `24-skill-reference` | 互动式 SKILL.md 建立教学 — 引导从零建立技能 |
-| `25-agents-reference` | 互动式 AGENTS.md 建立教学 — 依项目客制项目规范 |
-| `26-mcp-reference` | 互动式 MCP 设定教学 — 联机模式、安全性、自订 Server |
-| `27-gen-pptx` | 通用简报产制技能 — 六引擎工作流：技术文件/Repo/Spec→可编辑 .pptx |
-| `30-trae-opencode` | TRAE & OpenCode 双向驱动 — OpenCode↔TRAE 双向 CLI 驱动（bytedance/trae-agent） |
+| `browser` | Browser Control (Playwright + open-computer-use) |
+| `browseros-neo` | Browser Automation (BrowserOS neo) |
+| `cli-anything` | CLI Tool Discovery (cli-anything-hub) |
+| `gen-pptx` | Presentation Generator (Spec/Repo to Editable .pptx) |
+| `github` | Connect GitHub (CLI + push) |
+| `gitlab-personal` | Connect Personal GitLab (HTTPS+PAT) |
+| `graphify` | Knowledge Graph (Graphify) |
+| `markitdown` | Document Conversion (MarkItDown) |
+| `obsidian` | Connect Obsidian (MCPVault) |
+| `project-plan-feature` | Feature Planning (10-Step Plan + init_plan.py) |
+| `python-qc` | Python Code Quality |
+| `raster-to-svg` | Image to Vector (vtracer) |
+| `system-analysis-report` | System Analysis Report (Multi-lang HTML) |
+| `winmerge` | File/Folder Comparison (WinMerge) |
+| `workflow-skills` | Start/Shutdown/Project-Init Workflow Skills |
 
 安装后对 OpenCode 说该技能对应的关键字即可启动。
 

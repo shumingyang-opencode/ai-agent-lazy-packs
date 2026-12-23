@@ -29,7 +29,7 @@ secrets.*
 graphify-out/
 
 # 本機安裝技能
-.agents/
+# .agents/ install hub is tracked (not ignored)
 
 # 個人帳號與服務清單
 個人帳號與服務清單.md

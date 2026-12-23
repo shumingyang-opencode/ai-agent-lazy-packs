@@ -1,4 +1,4 @@
-﻿[**English**]() | [**繁体中文**](README.zh-TW.md) | [**简体中文**](README.zh-CN.md)
+[**English**]() | [**繁体中文**](README.zh-TW.md) | [**简体中文**](README.zh-CN.md)
 
 ---
 
@@ -13,7 +13,7 @@
 
 ## 安裝教學摘要
 
-本 Repo 提供 30+ 個「懶人包」（Lazy Packs），讓你在 OpenCode / Trae IDE / Codex 等 AI 編碼工具中快速安裝各種技能與 MCP 服務。以下是三步驟快速上手：
+本 Repo 提供 15 個「懶人包」（Lazy Packs），讓你在 OpenCode / Trae IDE / Codex 等 AI 編碼工具中快速安裝各種技能與 MCP 服務。以下是三步驟快速上手：
 
 **Step 1：環境建置**
 - 安裝 OpenCode：`npm install -g opencode-ai`（需 Node.js 18+）
@@ -43,7 +43,7 @@ Please read the repo content, list all available packs, and ask me which ones to
 
 The AI will:
 1. Read the repo's `SKILL.md` (entry point)
-  2. List all 30 packs
+  2. List all 15 packs
 3. Ask which ones you want to install (or "all")
 4. Automatically install your selection
 
@@ -57,33 +57,21 @@ Available skill names:
 
 | Skill Name | Corresponding Pack |
 |------------|-------------------|
-| `00-env-setup` | Environment Setup |
-| ~~01-notebooklm~~ | ~~Connect NotebookLM~~ |
-| `02-github` | Connect GitHub |
-| `03-svn` | Connect Company SVN |
-| `04-gitlab-internal` | Connect Company GitLab |
-| `05-gitlab-personal` | Connect Personal GitLab |
-| `06-obsidian` | Connect Obsidian |
-| `07-second-brain` | Second Brain Setup |
-| ~~08-firebase~~ | ~~Connect Firebase~~ |
-| `09-browser` | Browser Control |
-| `10-workflow-skills` | Start/Shutdown Workflow Skills |
-| ~~11-draw~~ | ~~Draw Skill (OpenAI gpt-image-2)~~ |
-| `12-markitdown` | Document Conversion (MarkItDown) |
-| `13-graphify` | Knowledge Graph (Graphify) |
-| `14-awesome-design-md` | Brand Design (Awesome DESIGN.md) |
-| `15-ui-ux-pro-max` | UI/UX Pro Max Design Intelligence |
-| `16-superpowers` | Superpowers — Full AI SDLC (14 skills, 1.9M installs) |
-| `18-frontend-design` | Frontend Design — Distinctive UI by Anthropic |
-| `19-feishu-lark` | Feishu/Lark Integration — Docs/Messages/Calendar/Base |
-| `20-jira-confluence` | Company JIRA & Confluence — Issue & Page Management |
-| `21-trac` | Company Trac — Ticket & Wiki Management |
-| `23-project-plan-feature` | Feature Planning — 10-Step Plan + init_plan.py |
-| `24-skill-reference` | Interactive SKILL.md Creation Tutorial |
-| `25-agents-reference` | Interactive AGENTS.md Creation Tutorial |
-| `26-mcp-reference` | Interactive MCP Setup Tutorial |
-| `27-gen-pptx` | Presentation Generator — Spec/Repo → Editable .pptx |
-| `30-trae-opencode` | TRAE ↔ OpenCode Bridge — Bidirectional CLI integration (bytedance/trae-agent) |
+| browser | Browser Control (Playwright + open-computer-use) |
+| browseros-neo | Browser Automation (BrowserOS neo) |
+| cli-anything | CLI Tool Discovery (cli-anything-hub) |
+| gen-pptx | Presentation Generator (Spec/Repo to Editable .pptx) |
+| github | Connect GitHub (CLI + push) |
+| gitlab-personal | Connect Personal GitLab (HTTPS+PAT) |
+| graphify | Knowledge Graph (Graphify) |
+| markitdown | Document Conversion (MarkItDown) |
+| obsidian | Connect Obsidian (MCPVault) |
+| project-plan-feature | Feature Planning (10-Step Plan + init_plan.py) |
+| python-qc | Python Code Quality |
+| raster-to-svg | Image to Vector (vtracer) |
+| system-analysis-report | System Analysis Report (Multi-lang HTML) |
+| winmerge | File/Folder Comparison (WinMerge) |
+| workflow-skills | Start/Shutdown/Project-Init Workflow Skills |
 
 Once installed, just say the corresponding keyword to OpenCode.
 
@@ -132,17 +120,13 @@ The lazy pack system includes a **Central Account Management System** that lets 
 
 ### Built-in Pack Support
 
-Some packs have a built-in "read account info" step that can use this file:
+Some packs have a built-in read account info step that can use this file:
 
 | Pack | Auto-reads |
 |------|------------|
-| #02 Connect GitHub | GitHub username |
-| #03 Connect Company SVN | SVN URL, login |
-| #04 Connect Company GitLab | GitLab URL, PAT credential |
-| #05 Connect Personal GitLab | GitLab URL, auth method |
-| #06 Connect Obsidian | Vault root path |
-| #20 JIRA & Confluence | JIRA / Confluence URL |
-| #21 Trac | Trac URL, login |
+| github | GitHub username |
+| gitlab-personal | GitLab URL, auth method |
+| obsidian | Vault root path |
 
 ### Security Notice
 

@@ -1,4 +1,4 @@
-﻿[**English**](README.md) | [**繁体中文**]() | [**简体中文**](README.zh-CN.md)
+[**English**](README.md) | [**繁体中文**]() | [**简体中文**](README.zh-CN.md)
 
 ---
 
@@ -38,28 +38,21 @@ npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --ski
 
 | Skill 名 | 對應懶人包 |
 |----------|-----------|
-| `00-env-setup` | 環境建置 |
-| `02-github` | 連接 GitHub |
-| `03-svn` | 連接公司 SVN |
-| `04-gitlab-internal` | 連接公司 GitLab |
-| `05-gitlab-personal` | 連接個人 GitLab |
-| `06-obsidian` | 連接 Obsidian |
-| `07-second-brain` | 第二大腦設定 |
-| `09-browser` | 瀏覽器控制 |
-| `10-workflow-skills` | 開工/收工技能 |
-| `12-markitdown` | 文件轉換技能 |
-| `13-graphify` | 知識圖譜技能 |
-| `14-awesome-design-md` | 品牌設計套用技能 |
-| `15-ui-ux-pro-max` | UI/UX Pro Max 設計智能 |
-| `16-superpowers` | Superpowers — 完整的 AI 軟體開發方法論（14 skills, 1.9M 安裝） |
-| `18-frontend-design` | Frontend Design — 辨識度優先的前端設計 |
-| `19-feishu-lark` | 安裝飛書 Lark — 文檔/訊息/群組/日曆/多維表格 |
-| `20-jira-confluence` | 安裝公司 JIRA & Confluence — Issue 管理、頁面搜尋、操作自動化 |
-| `21-trac` | 安裝公司 Trac — Ticket 管理、Wiki 查閱、搜尋自動化 |
-| `23-project-plan-feature` | 功能規劃技能 — 10 步驟規劃 + init_plan.py 自動建檔 |
-| `24-skill-reference` | 互動式 SKILL.md 建立教學 — 引導從零建立技能 |
-| `25-agents-reference` | 互動式 AGENTS.md 建立教學 — 依專案客製專案規範 |
-| `26-mcp-reference` | 互動式 MCP 設定教學 — 連線模式、安全性、自訂 Server |
+| `browser` | Browser Control (Playwright + open-computer-use) |
+| `browseros-neo` | Browser Automation (BrowserOS neo) |
+| `cli-anything` | CLI Tool Discovery (cli-anything-hub) |
+| `gen-pptx` | Presentation Generator (Spec/Repo to Editable .pptx) |
+| `github` | Connect GitHub (CLI + push) |
+| `gitlab-personal` | Connect Personal GitLab (HTTPS+PAT) |
+| `graphify` | Knowledge Graph (Graphify) |
+| `markitdown` | Document Conversion (MarkItDown) |
+| `obsidian` | Connect Obsidian (MCPVault) |
+| `project-plan-feature` | Feature Planning (10-Step Plan + init_plan.py) |
+| `python-qc` | Python Code Quality |
+| `raster-to-svg` | Image to Vector (vtracer) |
+| `system-analysis-report` | System Analysis Report (Multi-lang HTML) |
+| `winmerge` | File/Folder Comparison (WinMerge) |
+| `workflow-skills` | Start/Shutdown/Project-Init Workflow Skills |
 | `27-gen-pptx` | 通用簡報產製技能 — 六引擎工作流：技術文件/Repo/Spec→可編輯 .pptx |
 | `30-trae-opencode` | TRAE & OpenCode 雙向驅動 — OpenCode↔TRAE 雙向 CLI 驅動（bytedance/trae-agent） |
 

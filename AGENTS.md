@@ -1,4 +1,4 @@
-# AGENTS.md — agents-lazy-packs
+# AGENTS.md — opencode-lazy-packs
 
 ## 這個資料夾是什麼
 
