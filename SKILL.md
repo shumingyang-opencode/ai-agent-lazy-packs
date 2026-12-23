@@ -1,5 +1,5 @@
-﻿---
-name: agents-lazy-packs
+---
+name: opencode-lazy-packs
 description: Agents 懶人包全集 — 環境建置、MCP 串接、技能安裝，支援 OpenCode、Trae IDE、Codex 等多平台。說「安裝懶人包」「agents 懶人包」「trae 安裝」時載入
 ---
 
@@ -20,19 +20,25 @@ description: Agents 懶人包全集 — 環境建置、MCP 串接、技能安裝
 
 ## 步驟二：認識可用懶人包
 
-這個 repo 的 `skills/` 目錄下有 8 個技能。全部支援 `npx skills add` 一鍵安裝（OpenCode 用戶）。
+This repo provides 15 skills for OpenCode/Trae IDE/Codex. Install via npx skills add (OpenCode) or Trae skill import.
 
-| 編號 | Skill 名稱 | 說明 | 前置需求 |
-|------|-----------|------|---------|
-| 00 | `00-env-setup` | 安裝 Node.js、OpenCode、uv | 無 |
-| 01 | `01-github` | 連接 GitHub CLI + 驗證 push | #00 |
-| 02 | `02-gitlab-personal` | 連接個人 GitLab（HTTPS+PAT） | GitLab 帳號 |
-| 03 | `03-obsidian` | 連接 Obsidian MCPVault | 有 Obsidian vault |
-| 04 | `04-browser` | 安裝 Playwright + open-computer-use | #00 |
-| 05 | `05-workflow-skills` | 安裝開工/收工/初始化技能 | Obsidian |
-| 06 | `06-markitdown` | 安裝 MarkItDown 文件轉換技能 | #00 |
-| 07 | `07-graphify` | 安裝 Graphify 知識圖譜技能 | #00 + uv |
-| 08 | `08-gen-pptx` | 通用簡報產製 — 六引擎工作流：技術文件/Repo→可編輯 .pptx，專為 RD/FAE/AE 設計 | #00 |
+| Skill name | Description | Dependency |
+|----------|------|------|
+| browser | Setup Playwright + open-computer-use | None |
+| browseros-neo | Browser automation | None |
+| cli-anything | CLI tool discovery | None |
+| gen-pptx | Engineering PPT generation | None |
+| github | Setup GitHub CLI + push | None |
+| gitlab-personal | Setup personal GitLab (HTTPS+PAT) | GitLab account |
+| graphify | Setup Graphify knowledge graph | uv |
+| markitdown | Setup MarkItDown document conversion | None |
+| obsidian | Setup Obsidian MCPVault | Obsidian vault |
+| project-plan-feature | Feature planning | codebase-memory-mcp |
+| python-qc | Python code quality | Python 3 |
+| raster-to-svg | Image to vector | vtracer |
+| system-analysis-report | System analysis report | Node 18+ |
+| winmerge | File/folder comparison | WinMerge |
+| workflow-skills | Setup startup/shutdown/project-init | Obsidian |
 
 ## 步驟三：讓使用者選擇
 
@@ -42,7 +48,7 @@ description: Agents 懶人包全集 — 環境建置、MCP 串接、技能安裝
 以上是這份懶人包的所有項目。
 
 你可以：
-- 輸入編號組合 → 例如「00, 01, 03」只裝這三個
+- For example, enter browser github obsidian to install these three
 - 若有已安裝的項目 → 告訴我跳過
 
 你要安裝哪些？
@@ -62,7 +68,7 @@ npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --ski
 
 對使用者選取的每個項目，讀取對應的 `.md` 檔末尾的「Trae 對應操作」區塊，依照該區塊的步驟執行。若該區塊說明 CLI 工具安裝方式與 OpenCode 相同，則直接執行對應的 CLI 指令。
 
-> 若 `.md` 檔內無 Trae 區塊（如教學型 #07、#24~#26），則不需要安裝動作。
+> If a .md file lacks a Trae section (e.g. graphify, system-analysis-report), manual setup is required.
 
 ### Trae 安裝層級詢問（安裝前）
 
@@ -99,7 +105,7 @@ Trae 用戶在安裝每個技能/MCP 前，必須先詢問：
 
 ## 補充說明
 
-- `00-env-setup` 幾乎所有 pack 的前置，建議優先安裝
+- env-setup: All packs depend on this; recommended to install first
 - 已安裝的工具（如 Node.js、Git 等）安裝時會自動跳過
 - 全部 skill 內容都在 `skills/<名稱>/SKILL.md`，需要詳細步驟時直接讀取
 

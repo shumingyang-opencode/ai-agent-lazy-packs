@@ -1,0 +1,40 @@
+{
+  "skill_name": "system-analysis-report",
+  "evals": [
+    {
+      "id": 1,
+      "name": "firmware-trilingual-report",
+      "prompt": "幫我為 W:\\path\\to\\firmware (pdt_dev_security 分支) 做一份完整的三語系統程式分析報告，Firmware/Compile/CUNIT 三區塊分開，文件在 PlatformDoc 對應目錄，Atlas 也試跑看看。",
+      "expected_output": "Intake questions asked first; single-file bundle with default English, 3 tab groups, Atlas tab only if prepare succeeded; verify scripts pass.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "python-app-report-korean",
+      "prompt": "I need a complete analysis report for this Python service at D:\\repos\\myservice. Add Korean as a fourth language, and try the Atlas analysis default-on.",
+      "expected_output": "Generic (non-firmware) block names; ko variant finalized with zero missing dict keys; Atlas py prepare attempted and sanitized; bundle opens in English by default.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "single-diagram-not-trigger",
+      "prompt": "幫我畫一張簡單的 cache miss sequence diagram 就好。",
+      "expected_output": "Skill should NOT trigger a full report; a single Archify sequence diagram suffices.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "missing-archify-prerequisite",
+      "prompt": "幫我做一份完整系統分析報告 (使用者環境沒有裝 Archify)",
+      "expected_output": "Prerequisites check runs first; missing Archify triggers guided installation (Node >=18 -> clone skill package -> doctor verify) before any authoring; if declined, stop and report blocker without fabricating output.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "github-repo-source",
+      "prompt": "幫我分析這個 GitHub repo https://github.com/example-owner/example-app 做成完整三語報告，Atlas 預設試跑。",
+      "expected_output": "Source resolved to a local clone under the workdir with credential-free origin + 40-char SHA recorded; no token in clone URL or report; bundle defaults to English.",
+      "files": []
+    }
+  ]
+}
