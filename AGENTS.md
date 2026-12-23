@@ -1,4 +1,4 @@
-# AGENTS.md — opencode-lazy-packs
+# AGENTS.md — ai-agent-lazy-packs
 
 ## 專案概述
 
@@ -7,7 +7,7 @@ OpenCode / Codex AI Agent 懶人包倉庫。提供技能本體（`skills/`）+ �
 ## 資料夾結構
 
 ```
-opencode-lazy-packs/
+ai-agent-lazy-packs/
 ├── SKILL.md                    # 頂層 entry point（OpenCode skill 格式）
 ├── README.md                   # 人類可讀說明（三語）
 ├── AGENTS.md                   # AI agent 專案規則
@@ -35,7 +35,7 @@ opencode-lazy-packs/
 
 ## 安裝方式
 
-- **OpenCode**：`npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --skill <skill-name> -g -y`
+- **OpenCode**：`npx skills add https://github.com/shumingyang-opencode/ai-agent-lazy-packs --skill <skill-name> -g -y`
 - **Codex**：手動複製 skill 目錄到 `~/.codex/skills/`
 
 ## MCP 設定

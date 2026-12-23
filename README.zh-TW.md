@@ -18,7 +18,7 @@
 把這行貼給你的 AI agent：
 
 ```
-這是 Agents 懶人包全集 https://github.com/shumingyang-opencode/opencode-lazy-packs
+這是 Agents 懶人包全集 https://github.com/shumingyang-opencode/ai-agent-lazy-packs
 請讀取 repo 內容，列出所有可用的懶人包，問我要裝哪些。
 ```
 
@@ -31,7 +31,7 @@ AI 會自動：
 ### 方式二：一行指令手動裝（OpenCode）
 
 ```bash
-npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --skill <skill名> -g -y
+npx skills add https://github.com/shumingyang-opencode/ai-agent-lazy-packs --skill <skill名> -g -y
 ```
 
 可用的 skill 名：
@@ -168,12 +168,12 @@ PAT / Token **不要**寫入此檔案。它們應存放於對應平台的設定�
 ---
 ## 意見回饋
 
-- **Source**: https://github.com/mathruffian-dot/opencode-lazy-packs
+- **Source**: https://github.com/mathruffian-dot/ai-agent-lazy-packs
 
 ---
 
 ## 相關專案
 
-- **Source**: https://github.com/mathruffian-dot/opencode-lazy-packs
+- **Source**: https://github.com/mathruffian-dot/ai-agent-lazy-packs
 - **OpenCode**：[anomalyco/opencode](https://github.com/anomalyco/opencode) — 本懶人包所服務的 AI Coding Agent
 - ****：[.ai](https://www..ai) — 支援的另一平台

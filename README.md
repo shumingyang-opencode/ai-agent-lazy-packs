@@ -14,8 +14,8 @@
 - OpenCode config path: `~/.config/opencode/opencode.json`
 
 **Step 3: Install Skills**
-- Tell AI: "Help me install skills from `https://github.com/shumingyang-opencode/opencode-lazy-packs`"
-- Or use CLI: `npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --skill <skill-name> -g -y`
+- Tell AI: "Help me install skills from `https://github.com/shumingyang-opencode/ai-agent-lazy-packs`"
+- Or use CLI: `npx skills add https://github.com/shumingyang-opencode/ai-agent-lazy-packs --skill <skill-name> -g -y`
 
 > For detailed pack requirements and steps, see [SKILL.md](SKILL.md) and each pack's MD file.
 
@@ -26,7 +26,7 @@
 Paste this to your AI agent:
 
 ```
-This is the Agents Lazy Packs repo https://github.com/shumingyang-opencode/opencode-lazy-packs
+This is the Agents Lazy Packs repo https://github.com/shumingyang-opencode/ai-agent-lazy-packs
 Please read the repo content, list all available packs, and ask me which ones to install.
 ```
 
@@ -39,7 +39,7 @@ The AI will:
 ### Method 2: One-Line CLI Install (OpenCode)
 
 ```bash
-npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --skill <skill-name> -g -y
+npx skills add https://github.com/shumingyang-opencode/ai-agent-lazy-packs --skill <skill-name> -g -y
 ```
 
 Available skill names:
@@ -128,7 +128,7 @@ See the template's "Operation Rules" and "Security Rules" for details.
 
 ## Feedback
 
-- **Source**: https://github.com/shumingyang-opencode/opencode-lazy-packs
+- **Source**: https://github.com/shumingyang-opencode/ai-agent-lazy-packs
 
 ---
 

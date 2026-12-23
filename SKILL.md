@@ -1,5 +1,5 @@
 ---
-name: opencode-lazy-packs
+name: ai-agent-lazy-packs
 description: Agents lazy packs for OpenCode. Install, configure MCP servers and skills.
 ---
 
@@ -49,7 +49,7 @@ This repo provides 15 skills for OpenCode/Codex. Install via npx skills add (Ope
 對使用者選取的每個 skill，執行：
 
 ```bash
-npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --skill <skill名稱> -g -y
+npx skills add https://github.com/shumingyang-opencode/ai-agent-lazy-packs --skill <skill名稱> -g -y
 ```
 
 ## 步驟五：安裝後驗證

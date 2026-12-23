@@ -5,7 +5,7 @@ description: Central install hub for OpenCode lazy packs. Provides installation 
 
 # Install Hub
 
-This is the central installation hub for the opencode-lazy-packs repository.
+This is the central installation hub for the ai-agent-lazy-packs repository.
 
 ## Available Skills
 
@@ -33,14 +33,14 @@ This is the central installation hub for the opencode-lazy-packs repository.
 Paste this to your AI agent:
 
 ```
-This is the Agents Lazy Packs repo https://github.com/shumingyang-opencode/opencode-lazy-packs
+This is the Agents Lazy Packs repo https://github.com/shumingyang-opencode/ai-agent-lazy-packs
 Please read the repo content, list all available packs, and ask me which ones to install.
 ```
 
 ### Method 2: CLI Install (OpenCode)
 
 ```bash
-npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --skill <skill-name> -g -y
+npx skills add https://github.com/shumingyang-opencode/ai-agent-lazy-packs --skill <skill-name> -g -y
 ```
 
 ## Template Variables
