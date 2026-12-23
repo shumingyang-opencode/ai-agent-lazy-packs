@@ -107,4 +107,4 @@ npx skills list -g
 | 日期 | 版本 | 更新內容 |
 |------|------|---------|
 | 2026-08-19 | v0.1 | 初版 |
-| 2026-10-07 | v0.2 | 更新到上游 1.3.1：新增 `implement-spec / pr / retro`，刪除 `resolving-merge-conflicts`，`CONTEXT.md` → `GLOSSARY.md` Breaking（舊專案需 `git mv`，已遷移 trae-lark-integration-eval / jetson-thor-sensor-isp / mattpocock-skills-tw）；`handoff` 重貼 Obsidian Vault 客製；新增公司 JIRA / Trac tracker 模板（見 `~/.agents/skills/setup-matt-pocock-skills/issue-tracker-jira.md`、`issue-tracker-trac.md`） |
+| 2026-10-07 | v0.2 | 更新到上游 1.3.1：新增 `implement-spec / pr / retro`，刪除 `resolving-merge-conflicts`，`CONTEXT.md` → `GLOSSARY.md` Breaking（舊專案需 `git mv`，已遷移 -lark-integration-eval / jetson-thor-sensor-isp / mattpocock-skills-tw）；`handoff` 重貼 Obsidian Vault 客製；新增公司 JIRA / Trac tracker 模板（見 `~/.agents/skills/setup-matt-pocock-skills/issue-tracker-jira.md`、`issue-tracker-trac.md`） |

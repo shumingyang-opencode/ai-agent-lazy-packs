@@ -69,7 +69,6 @@ Available skill names:
 | raster-to-svg | Image to Vector (vtracer) |
 | system-analysis-report | System Analysis Report (Multi-lang HTML) |
 | winmerge | File/Folder Comparison (WinMerge) |
-| workflow-skills | Start/Shutdown/Project-Init Workflow Skills |
 
 Once installed, just say the corresponding keyword to OpenCode.
 

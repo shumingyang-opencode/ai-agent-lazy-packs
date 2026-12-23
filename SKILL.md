@@ -27,7 +27,6 @@ This repo provides 15 skills for OpenCode/Codex. Install via npx skills add (Ope
 | raster-to-svg | Image to vector | vtracer |
 | system-analysis-report | System analysis report | Node 18+ |
 | winmerge | File/folder comparison | WinMerge |
-| workflow-skills | Setup startup/shutdown/project-init | Obsidian |
 
 ## 步驟三：讓使用者選擇
 
