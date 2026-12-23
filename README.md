@@ -1,38 +1,29 @@
-[**English**]() | [**繁体中文**](README.zh-TW.md) | [**简体中文**](README.zh-CN.md)
-
----
-
-[[_TOC_]]
-
 # Agents Lazy Packs
 
-> Supports **OpenCode**, ****, **Codex** and more.
-> Each pack includes install, update and removal instructions for each platform.
+> Supports **OpenCode** and **Codex**. Each pack includes install, update and removal instructions.
 
 ---
 
-## 安裝教學摘要
+## Quick Start
 
-本 Repo 提供 15 個「懶人包」（Lazy Packs），讓你在 OpenCode /  / Codex 等 AI 編碼工具中快速安裝各種技能與 MCP 服務。以下是三步驟快速上手：
+**Step 1: Environment Setup**
+- Install OpenCode: `npm install -g opencode-ai` (requires Node.js 18+)
 
-**Step 1：環境建置**
-- 安裝 OpenCode：`npm install -g opencode-ai`（需 Node.js 18+）
+**Step 2: MCP Setup**
+- Paste a Lazy Pack (MD file) content to AI, which will auto-edit your MCP config
+- OpenCode config path: `~/.config/opencode/opencode.json`
 
-**Step 2：MCP 串接**
-- 將所需的 Lazy Pack（MD 檔案）內容貼給 AI，它會自動編輯對應的 MCP 設定檔
-- OpenCode 設定檔路徑：`~/.config/opencode/opencode.json`
+**Step 3: Install Skills**
+- Tell AI: "Help me install skills from `https://github.com/shumingyang-opencode/opencode-lazy-packs`"
+- Or use CLI: `npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --skill <skill-name> -g -y`
 
-**Step 3：技能安裝**
-- 對 AI 說「幫我安裝位在 `https://github.com/...` 的技能」即可一鍵安裝
-- 或使用 CLI：`npx skills add https://github.com/shumingyang-opencode/opencode-lazy-packs --skill <skill-name> -g -y`
-
-> 詳細各 Pack 的前置需求與操作步驟，請見 [SKILL.md](SKILL.md) 或各 Pack 的 MD 檔案。
+> For detailed pack requirements and steps, see [SKILL.md](SKILL.md) and each pack's MD file.
 
 ## How to Use
 
-### Method 1: Let AI Install for You (Easiest)
+### Method 1: Let AI Install (Easiest)
 
-Paste this line to your AI agent:
+Paste this to your AI agent:
 
 ```
 This is the Agents Lazy Packs repo https://github.com/shumingyang-opencode/opencode-lazy-packs
@@ -41,7 +32,7 @@ Please read the repo content, list all available packs, and ask me which ones to
 
 The AI will:
 1. Read the repo's `SKILL.md` (entry point)
-  2. List all 15 packs
+2. List all 14 packs
 3. Ask which ones you want to install (or "all")
 4. Automatically install your selection
 
@@ -55,44 +46,27 @@ Available skill names:
 
 | Skill Name | Corresponding Pack |
 |------------|-------------------|
-| browser | Browser Control (Playwright + open-computer-use) |
-| browseros-neo | Browser Automation (BrowserOS neo) |
-| cli-anything | CLI Tool Discovery (cli-anything-hub) |
-| gen-pptx | Presentation Generator (Spec/Repo to Editable .pptx) |
-| github | Connect GitHub (CLI + push) |
-| gitlab-personal | Connect Personal GitLab (HTTPS+PAT) |
-| graphify | Knowledge Graph (Graphify) |
-| markitdown | Document Conversion (MarkItDown) |
-| obsidian | Connect Obsidian (MCPVault) |
-| project-plan-feature | Feature Planning (10-Step Plan + init_plan.py) |
-| python-qc | Python Code Quality |
-| raster-to-svg | Image to Vector (vtracer) |
-| system-analysis-report | System Analysis Report (Multi-lang HTML) |
-| winmerge | File/Folder Comparison (WinMerge) |
+| `browser` | Browser Control (Playwright + open-computer-use) |
+| `browseros-neo` | Browser Automation (BrowserOS neo) |
+| `cli-anything` | CLI Tool Discovery (cli-anything-hub) |
+| `gen-pptx` | Presentation Generator (Spec/Repo to Editable .pptx) |
+| `github` | Connect GitHub (CLI + push) |
+| `gitlab-personal` | Connect Personal GitLab (HTTPS+PAT) |
+| `graphify` | Knowledge Graph (Graphify) |
+| `markitdown` | Document Conversion (MarkItDown) |
+| `obsidian` | Connect Obsidian (MCPVault) |
+| `project-plan-feature` | Feature Planning (10-Step Plan + init_plan.py) |
+| `python-qc` | Python Code Quality |
+| `raster-to-svg` | Image to Vector (vtracer) |
+| `system-analysis-report` | System Analysis Report (Multi-lang HTML) |
+| `winmerge` | File/Folder Comparison (WinMerge) |
 
 Once installed, just say the corresponding keyword to OpenCode.
 
-### Method 3: Manual Install ()
-
-If you use ****, each pack has a `##  對應操作` section at the end explaining how to install, update, and remove the service.
-
-```bash
-# {
-#   "mcpServers": {
-#     "obsidian": {
-#       "command": "npx",
-#       "args": ["@bitbonsai/mcpvault", "<VAULT_PATH>"]
-#     }
-#   }
-# }
-```
-
-> For global MCP settings, edit `%APPDATA%\\User\mcp.json` (compatible with Cursor).
-
-### Method 4: Manual Download (MD Files)
+### Method 3: Manual Download (MD Files)
 
 1. Download the corresponding lazy pack (MD file)
-2. Open terminal and run `opencode` in your project directory (or open )
+2. Open terminal and run `opencode` in your project directory
 3. Paste the pack content to the AI — it will execute automatically
 
 ---
@@ -116,13 +90,13 @@ The lazy pack system includes a **Central Account Management System** that lets 
 
 ### Built-in Pack Support
 
-Some packs have a built-in read account info step that can use this file:
+Some packs have a built-in "read account info" step that can use this file:
 
 | Pack | Auto-reads |
 |------|------------|
-| github | GitHub username |
-| gitlab-personal | GitLab URL, auth method |
-| obsidian | Vault root path |
+| `github` | GitHub username |
+| `gitlab-personal` | GitLab URL, auth method |
+| `obsidian` | Vault root path |
 
 ### Security Notice
 
@@ -136,11 +110,11 @@ See the template's "Operation Rules" and "Security Rules" for details.
 
 ## Agent Setup Reference
 
-| Item | OpenCode |  |
-|------|----------|----------|
-| Global Config | `~/.config/opencode/opencode.json` | `%APPDATA%\\User\mcp.json` |
-| Skill Mechanism | `.agents/skills/` or `~/.agents/skills/` (global) | `.agents/skills/` or `~/.agents/skills/` (global) |
-| Commands | `/` built-in commands | GUI interface |
+| Item | OpenCode |
+|------|----------|
+| Global Config | `~/.config/opencode/opencode.json` |
+| Skill Mechanism | `.agents/skills/` or `~/.agents/skills/` (global) |
+| Commands | `/` built-in commands |
 
 ---
 
@@ -148,32 +122,16 @@ See the template's "Operation Rules" and "Security Rules" for details.
 
 - [ ] **OpenCode users**: Node.js 18+ installed
 - [ ] Internet connection
-- [ ] See each pack's prerequisites in the "前置需求" column of [SKILL.md](SKILL.md)
+- [ ] See each pack's prerequisites in the "Dependency" column of [SKILL.md](SKILL.md)
 
 ---
 
-## Pack List (Supports OpenCode /  / Codex etc.)
-
-| # | Name | Type | Version | Description | Support |
-|---|------|------|---------|-------------|---------|
-| 00 | [Environment Setup](00-環境建置.md) | CLI | v0.3 | OpenCode + Node.js + uv basic env setup | ✅ |
-| 01 | [Connect GitHub](01-連接-GitHub.md) | MCP | v0.4 | GitHub CLI auth + repo commit/push verification | ✅ |
-| 02 | [Connect Personal GitLab](02-連接-個人GitLab.md) | MCP | v0.4 | Connect via HTTPS + PAT to GitLab.com | ✅ |
-| 03 | [Connect Obsidian](03-建立第二大腦-Obsidian.md) | MCP | v0.3 | Obsidian MCP Vault - notes, search, management | ✅ |
-| 04 | [Install Browser Control](04-安裝瀏覽器控制.md) | MCP | v0.4 | ego-lite browser + macOS desktop UI automation | ✅ |
-| 05 | [Start/Shutdown/Init Skills](05-開工收工初始化技能.md) | Skill | v0.3 | 3 global skills + weekly-report extension: startup, shutdown, project-init, weekly-report | ✅ |
-| 06 | [MarkItDown Document Convert](06-markitdown.md) | Skill | v0.3 | Auto-convert PDF/Office/CSV/JSON/Image/Audio to MD | ✅ |
-| 07 | [Graphify Knowledge Graph](07-graphify.md) | Skill | v0.1 | Code knowledge graph engine - NL queries replace grep | ✅ |
-| 08 | [Presentation Generator](08-通用簡報產製.md) | Skill | v0.1 | 6-engine workflow: docs/repo/spec → editable .pptx | ✅ |
-
----
 ## Feedback
 
-- **Source**: https://github.com/mathruffian-dot/opencode-lazy-packs
+- **Source**: https://github.com/shumingyang-opencode/opencode-lazy-packs
 
 ---
 
 ## Related Projects
 
-- **Source**: https://github.com/mathruffian-dot/opencode-lazy-packs
 - **OpenCode**: [anomalyco/opencode](https://github.com/anomalyco/opencode) — The AI Coding Agent this pack serves
