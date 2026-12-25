@@ -15,17 +15,3 @@ python scripts/convert.py 報告.docx -o 報告.md
 ```
 
 **相依：** `markitdown`（`pip install 'markitdown[xls,audio-transcription]'`）
-
-## `init_plan.py`
-
-透過 10 步驟模板初始化功能規劃目錄，用於 project-plan-feature 技能：
-
-```bash
-# 自動偵測專案根目錄
-python scripts/init_plan.py --name "My_Feature"
-
-# 手動指定路徑
-python scripts/init_plan.py --name "Web_Dashboard" --project-root ~/my-project
-```
-
-**相依：** 無（僅使用 Python 標準函式庫）

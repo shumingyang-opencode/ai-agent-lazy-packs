@@ -47,7 +47,6 @@ npx skills add https://github.com/shumingyang-opencode/ai-agent-lazy-packs --ski
 | `graphify` | Knowledge Graph (Graphify) |
 | `markitdown` | Document Conversion (MarkItDown) |
 | `obsidian` | Connect Obsidian (MCPVault) |
-| `project-plan-feature` | Feature Planning (10-Step Plan + init_plan.py) |
 | `python-qc` | Python Code Quality |
 | `raster-to-svg` | Image to Vector (vtracer) |
 | `system-analysis-report` | System Analysis Report (Multi-lang HTML) |

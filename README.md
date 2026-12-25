@@ -32,7 +32,7 @@ Please read the repo content, list all available packs, and ask me which ones to
 
 The AI will:
 1. Read the repo's `SKILL.md` (entry point)
-2. List all 14 packs
+2. List all 13 packs
 3. Ask which ones you want to install (or "all")
 4. Automatically install your selection
 
@@ -55,7 +55,6 @@ Available skill names:
 | `graphify` | Knowledge Graph (Graphify) |
 | `markitdown` | Document Conversion (MarkItDown) |
 | `obsidian` | Connect Obsidian (MCPVault) |
-| `project-plan-feature` | Feature Planning (10-Step Plan + init_plan.py) |
 | `python-qc` | Python Code Quality |
 | `raster-to-svg` | Image to Vector (vtracer) |
 | `system-analysis-report` | System Analysis Report (Multi-lang HTML) |

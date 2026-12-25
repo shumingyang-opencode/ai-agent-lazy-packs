@@ -13,8 +13,8 @@ ai-agent-lazy-packs/
 ├── AGENTS.md                   # AI agent 專案規則
 ├── TEMPLATE_VARIABLES.md       # 模板變數定義
 ├── 個人帳號與服務清單.sample.md  # 帳號清單範本（脫敏版）
-├── skills/                     # 14 個技能本體（純名稱，無編號）
-├── .agents/skills/install/     # 15 個 install 宣告檔
+├── skills/                     # 13 個技能本體（純名稱，無編號）
+├── .agents/skills/install/     # 14 個 install 宣告檔
 ├── .archify/                   # 互動式架構圖
 └── scripts/                    # 專案級腳本
 ```

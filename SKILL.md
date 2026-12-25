@@ -9,7 +9,7 @@ description: Agents lazy packs for OpenCode. Install, configure MCP servers and 
 
 ## 步驟二：認識可用懶人包
 
-This repo provides 15 skills for OpenCode/Codex. Install via npx skills add (OpenCode) or  skill import.
+This repo provides 13 skills for OpenCode/Codex. Install via npx skills add (OpenCode) or  skill import.
 
 | Skill name | Description | Dependency |
 |----------|------|------|
@@ -22,7 +22,6 @@ This repo provides 15 skills for OpenCode/Codex. Install via npx skills add (Ope
 | graphify | Setup Graphify knowledge graph | uv |
 | markitdown | Setup MarkItDown document conversion | None |
 | obsidian | Setup Obsidian MCPVault | Obsidian vault |
-| project-plan-feature | Feature planning | codebase-memory-mcp |
 | python-qc | Python code quality | Python 3 |
 | raster-to-svg | Image to vector | vtracer |
 | system-analysis-report | System analysis report | Node 18+ |

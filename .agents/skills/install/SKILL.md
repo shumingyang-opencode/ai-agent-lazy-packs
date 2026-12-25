@@ -16,11 +16,11 @@ This is the central installation hub for the ai-agent-lazy-packs repository.
 | `cli-anything` | CLI tool discovery | `cli-anything.md` |
 | `gen-pptx` | PPT generation | `gen-pptx.md` |
 | `github` | GitHub CLI setup | `github.md` |
+| `gitlab-personal` | Setup personal GitLab (HTTPS+PAT) | `gitlab-personal.md` |
 | `graphify` | Knowledge graph | `graphify.md` |
 | `markitdown` | Document conversion | `markitdown.md` |
 | `mattpocock-skills` | Matt Pocock skills | `mattpocock-skills.md` |
 | `obsidian` | Obsidian MCP setup | `obsidian.md` |
-| `project-plan-feature` | Feature planning | `project-plan-feature.md` |
 | `python-qc` | Python code quality | `python-qc.md` |
 | `raster-to-svg` | Image to vector | `raster-to-svg.md` |
 | `system-analysis-report` | System analysis report | `system-analysis-report.md` |
